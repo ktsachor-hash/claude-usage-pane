@@ -1,0 +1,17 @@
+{
+  "name": "usage-pane",
+  "version": "0.2.0",
+  "description": "A side pane that shows your Claude plan limits (5-hour and weekly), context window fill and estimated session cost, open by default in every session.",
+  "author": { "name": "ktsachor-hash" },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Pane language. 'auto' follows your system locale (English fallback).",
+      "default": "auto",
+      "options": ["auto", "en", "he"]
+    }
+  }
+}

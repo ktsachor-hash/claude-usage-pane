@@ -1,0 +1,12 @@
+{
+  "name": "claude-usage-pane",
+  "owner": { "name": "ktsachor-hash" },
+  "description": "Claude Code mod: a Usage side pane with plan limits, context fill and session cost.",
+  "plugins": [
+    {
+      "name": "usage-pane",
+      "source": "./",
+      "description": "A side pane that shows your Claude plan limits (5-hour and weekly), context window fill and estimated session cost, open by default in every session."
+    }
+  ]
+}
